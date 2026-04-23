@@ -1,0 +1,4 @@
+.env
+/__pycache__
+/calculator/pkg
+/functions/__pycache__
